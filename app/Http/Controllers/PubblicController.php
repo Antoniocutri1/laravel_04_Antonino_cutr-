@@ -9,4 +9,8 @@ class PubblicController extends Controller
     public function homepage(){
         return view('welcome');
     }
+
+    public function aboutUs(){
+        return view('chi_siamo');
+    }
 }

@@ -6,9 +6,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PubblicController::class, 'homepage'])->name('home');
 
-Route::get('/chi-siamo', function () {
-    return view('chi_siamo');
-})->name('chi-siamo');
+Route::get('/chi-siamo',[PubblicController::class, 'aboutUs'])->name('chi-siamo');
 
 Route::get('/service', [ServiceController::class, 'service'])->name('servizi');
 Route::get('/service/{id}',[ServiceController::class, 'detail'])->name('detail');
