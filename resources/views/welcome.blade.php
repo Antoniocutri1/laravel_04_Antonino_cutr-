@@ -1,5 +1,4 @@
 <x-layout>
-    <x-navbar/>
 
     <header class="container">
         <div class="row vh-100">

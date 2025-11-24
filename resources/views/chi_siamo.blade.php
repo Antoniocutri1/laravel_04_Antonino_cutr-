@@ -1,7 +1,4 @@
 <x-layout>
-
-    <x-navbar/>
-
     
     <header class="container ">
         <div class="row vh-100 text-center align-items-center justify-content-center">

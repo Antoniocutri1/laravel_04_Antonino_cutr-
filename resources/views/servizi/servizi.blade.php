@@ -1,7 +1,5 @@
 <x-layout>
 
-    <x-navbar/>
-
     <header>
         <h1 class="text-center text-danger mt-2">
             SERVIZI 

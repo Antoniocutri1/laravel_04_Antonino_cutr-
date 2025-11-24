@@ -1,7 +1,5 @@
 <x-layout>
     
-    <x-navbar/>
-
     <header>
         <h1 class=" text-danger display-3 fw-bold mt-2 text-center">
             Dettaglio
