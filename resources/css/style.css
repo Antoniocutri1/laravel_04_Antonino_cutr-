@@ -5,3 +5,15 @@
     background-position: center;
     background-size: cover;
 }
+
+.bg-detail{
+    background-image: url('../../public/media/pesca.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.blurry{
+    background-image: url('../../public/media/sfocatura.jpg');
+    background-position: center;
+    background-size: cover;
+}
